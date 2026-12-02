@@ -44,7 +44,19 @@ Here is the Stats220 course page:
 [Stats220 Course](https://courseoutline.auckland.ac.nz)
 
 ---
+## Projects
 
+### Daily Steps and Lifestyle Factors
+An R Markdown report summarising daily step counts, activity types, and weather conditions.
+[View R Markdown source](dynamic_report.Rmd)
+
+### Visual Data Story
+A visual report that uses three charts to tell a data story.
+[View HTML report file](visual_data_story.html)
+
+### R Meme and GIF Creation
+A static meme and an animated GIF created in R.
+[View R script](meme.R) · [View animated GIF](my_animated_meme.gif)
 ## My meme
 
 A meme that captures how I currently feel about my university studies is:
